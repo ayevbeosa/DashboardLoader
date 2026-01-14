@@ -14,11 +14,16 @@ Fetches User Profile and User Stats simultaneously using `async` within a `corou
 Builds the UI using declarative Compose functions instead of XML.
 - **Impact:** Reduces boilerplate and ensures UI is a direct reflection of the State.
 
-### 3. Lifecycle-Aware State (`collectAsStateWithLifecycle`)
+### 3. Dependency Injection with Hilt
+- **Decoupling**: Uses @Inject and @HiltViewModel to remove hardcoded dependencies.
+- **Testability**: Easily swap real repositories for fakes/mocks in Unit Tests.
+- **Scope Management**: Automatically manages the lifecycle of the Repository and ViewModel.
+
+### 4. Lifecycle-Aware State (`collectAsStateWithLifecycle`)
 Consumes the ViewModel's `StateFlow` using the latest Compose APIs.
 - **Impact:** Automatically pauses flow collection when the app is backgrounded, optimizing system resources.
 
-### 4. Robust Architecture (MVVM)
+### 5. Robust Architecture (MVVM)
 Clean separation of concerns. The ViewModel holds no reference to the View, making the code testable and modular.
 
 ## 🛠 Tech Stack
